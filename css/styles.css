@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* GLOBAL STYLING */
+body {
+    margin: 0;
+    background-color: #121212;
+    color: #e5e7eb;
+    font-family: "Inter", sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: 1fr;
+}
+
+.g-header {
+    grid-area: header;
+    background-color: #1e1e1e;
+    border-bottom: 2px solid #2d2d2d;
+    padding: 24px;
+
+    display: grid;
+    grid-template-areas: "name nav";
+    grid-template-columns: 1fr auto;
+    align-items: center;
+
+    & h1 {
+        grid-area: name;
+        margin: 0;
+        font-size: 1.5rem;
+    }
+}
+
+main {
+    grid-area: main;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+.g-footer {
+    grid-area: footer;
+    background-color: #1e1e1e;
+    border-top: 2px solid #2d2d2d;
+    padding: 16px;
+    text-align: center;
+    color: #9ca3af;
+
+    & p {
+        margin: 0;
+        font-size: 0.9rem;
+    }
+}
+
+.g-nav {
+    grid-area: nav;
+    display: flex;
+    column-gap: 24px;
+
+    & a {
+        color: #e5e7eb;
+        text-decoration: none;
+    }
+
+    & a:hover {
+        color: #60a5fa;
+    }
+
+    & .g-current {
+        color: #60a5fa;
+        font-weight: bold;
+    }
+}
+
+/* HOME PAGE STYLING */
+#p-home #s-intro {
+    padding-top: 48px;
+    padding-bottom: 48px;
+    border-bottom: 2px solid #2d2d2d;
+
+    & .welcome {
+        color: #60a5fa;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-weight: bold;
+    }
+
+    & h2 {
+        font-size: 3rem;
+        margin: 0;
+    }
+
+    & h3 {
+        color: #9ca3af;
+        font-size: 1.2rem;
+        font-weight: normal;
+    }
+}
+
+/* RESPONSIVE STYLING */
+@media (max-width: 700px) {
+    .g-header {
+        grid-template-areas:
+            "name"
+            "nav";
+        grid-template-columns: 1fr;
+        row-gap: 16px;
+        text-align: center;
+    }
+
+    .g-nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        column-gap: 16px;
+        row-gap: 12px;
+    }
+
+    main {
+        padding: 20px;
+    }
+}
