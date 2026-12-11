@@ -1,0 +1,223 @@
+/* css variables for colours */
+:root {
+  --page-bg: #f3f5f9;
+  --panel-bg: #ffffff;
+  --panel-border: #d8dde7;
+  --text: #1f2933;
+  --muted: #52606d;
+  --one: #ef8354;
+  --two: #f6bd60;
+  --three: #84a98c;
+  --four: #4ea8de;
+  --five: #b8a1ff;
+  --six: #ff7aa2;
+}
+
+* {
+  /* border-box sets widths and heights to include padding and borders, making it easier to size elements */
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--page-bg);
+  color: var(--text);
+}
+
+code {
+  font-family: "Courier New", Courier, monospace;
+}
+
+.page {
+  width: min(960px, calc(100% - 32px));
+  margin: 32px auto 48px;
+}
+
+.intro,
+.challenge {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.intro {
+  margin-bottom: 24px;
+}
+
+.intro h1,
+.challenge h2 {
+  margin-top: 0;
+}
+
+.challenge {
+  margin-bottom: 24px;
+}
+
+.challenge-heading p,
+.intro p {
+  color: var(--muted);
+}
+
+.challenge img {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  margin-bottom: 20px;
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.layout {
+  width: 100%;
+  max-width: 620px;
+  padding: 16px;
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.box {
+  min-height: 72px;
+  padding: 16px;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.layout-1 .box:nth-of-type(1),
+.layout-2 .box:nth-of-type(2),
+.layout-3 .box:nth-of-type(1) {
+  background: var(--one);
+}
+
+.layout-1 .box:nth-of-type(2),
+.layout-2 .box:nth-of-type(1),
+.layout-3 .box:nth-of-type(2) {
+  background: var(--two);
+}
+
+.layout-1 .box:nth-of-type(3),
+.layout-2 .box:nth-of-type(3),
+.layout-3 .box:nth-of-type(3) {
+  background: var(--three);
+}
+
+.layout-1 .box:nth-of-type(4),
+.layout-2 .box:nth-of-type(4),
+.layout-3 .box:nth-of-type(4) {
+  background: var(--four);
+}
+
+.layout-1 .box:nth-of-type(5),
+.layout-2 .box:nth-of-type(5),
+.layout-3 .box:nth-of-type(5) {
+  background: var(--five);
+}
+
+.layout-1 .box:nth-of-type(6),
+.layout-2 .box:nth-of-type(6),
+.layout-3 .box:nth-of-type(6) {
+  background: var(--six);
+}
+
+/* ------------------------------------------------------------------------------------- */
+/* YOUR CHALLENGE SOLUTION */
+/* Your solution is added to the style rules below. You can add to the existing rules, but do not delete any of the existing code. */
+
+/* Puzzle 1 - Recreate the target using only the .layout-1 container rule. */
+.layout-1 {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: 1fr 2fr;
+  gap: 15px 15px;
+}
+
+/* Puzzle 2 - Recreate the target using the line based approach within the defined style rules below. */
+.layout-2 {
+  gap: 15px 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+.layout-2 .box:nth-of-type(1) {
+  grid-column-start: 1;
+  grid-column-end: 1;
+  grid-row-start: 1;
+  grid-row-end: 4;
+}
+
+.layout-2 .box:nth-of-type(2) {
+  grid-column-start: 2;
+  grid-column-end: 5;
+  grid-row-start: 1;
+  grid-row-end: 1;
+}
+
+.layout-2 .box:nth-of-type(3) {
+  grid-column-start: 2;
+  grid-column-end: 2;
+  grid-row-start: 2;
+  grid-row-end: 2;
+}
+
+.layout-2 .box:nth-of-type(4) {
+  grid-column-start: 3;
+  grid-column-end: 5;
+  grid-row-start: 2;
+  grid-row-end: 2;
+}
+
+.layout-2 .box:nth-of-type(5) {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 3;
+}
+
+.layout-2 .box:nth-of-type(6) {
+  grid-column-start: 4;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 3;
+}
+
+/* Puzzle 3 - Recreate the target using template area approach within the defined style rules below. */
+.layout-3 {
+  gap: 15px 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 2fr 1fr;
+    grid-template-areas:
+        "one one two two"
+        "three four four five"
+        "three six . five"
+}
+
+.layout-3 .box:nth-of-type(1) {
+  grid-area: one;
+}
+
+.layout-3 .box:nth-of-type(2) {
+  grid-area: two;
+}
+
+.layout-3 .box:nth-of-type(3) {
+  grid-area: three;
+}
+
+.layout-3 .box:nth-of-type(4) {
+  grid-area: four;
+}
+
+.layout-3 .box:nth-of-type(5) {
+  grid-area: five;
+}
+
+.layout-3 .box:nth-of-type(6) {
+  grid-area: six;
+}

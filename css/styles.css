@@ -83,7 +83,6 @@ main {
 .g-card {
     background-color: #1e1e1e;
     border: 2px solid #2d2d2d;
-    /* border-radius: 8px; */
     padding: 24px;
     color: #e5e7eb;
     text-decoration: none;
@@ -277,7 +276,7 @@ h2 i {
 }
 
 
-/* OTHER SAMPLES PAGE STYLING */
+/* GAME DESIGN PAGE STYLING */
 #p-game-design #s-projects {
     display: grid;
     grid-template-areas:
@@ -310,7 +309,58 @@ h2 i {
 }
 
 
+/* IT & WEB PROJECTS PAGE STYLING */
+#p-web-apps #s-intro {
+    border-bottom: 2px solid #2d2d2d;
+    margin-bottom: 24px;
+}
+
+#p-web-apps #s-projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+
+    & img {
+        width: 100%;
+        height: auto;
+    }
+
+    & .g-card {
+        display: flex;
+        flex-direction: column;
+
+        & h3 {
+            margin-top: 8px;
+            margin-bottom: 8px;
+        }
+
+        & p {
+            margin-top: 8px;
+        }
+
+        & h4 {
+            margin-top: 16px;
+            margin-bottom: 8px;
+        }
+
+        & ul {
+            margin-top: 0;
+        }
+
+        & a {
+            margin-top: auto;
+        }
+    }
+}
+
+
 /* RESPONSIVE STYLING */
+@media (max-width: 1000px) {
+    #p-web-apps #s-projects {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
 @media (max-width: 700px) {
     .g-header {
         grid-template-areas:
@@ -369,5 +419,9 @@ h2 i {
             display: block;
             margin: 0 auto;
         }
+    }
+
+    #p-web-apps #s-projects {
+        grid-template-columns: 1fr;
     }
 }

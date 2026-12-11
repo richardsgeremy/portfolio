@@ -1,0 +1,164 @@
+/* Imported Google web fonts */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Joan&family=Kdam+Thmor+Pro&family=League+Gothic&family=Raleway&family=Roboto+Slab&family=Shadows+Into+Light&display=swap');
+
+/* Center the page easily */
+html {
+    display: grid;
+    justify-content: center;
+}
+
+/* Our main grid  */
+body {
+    color: #5d5d5d;
+    font-family: 'Raleway', sans-serif;
+    margin: 0;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+
+    display: grid;
+    max-width: 990px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+        "header header header"
+        "adams sewell coplien"
+        "atwood atwood coplien"
+        "dijkstra dijkstra dijkstra"
+        "osborne gates gates";
+    row-gap: 40px;
+    column-gap: 30px;
+}
+
+/* Other tag styles */
+p {
+    margin: 0;
+}
+
+header {
+    grid-area: header;
+    color: #9fafba;
+    font-size: 1rem;
+}
+
+h1 {
+    color: #5d5d5d;
+    font-size: 3rem;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* Styling our font aweseome icons */
+i {
+    color: #9fafba;
+    font-size: 1.5rem;
+}
+
+/* Individual author classes */
+.adams {
+    grid-area: adams;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+
+    .author {
+        font-size: 1.5rem;
+    }
+}
+
+.sewell {
+    grid-area: sewell;
+    font-family: 'Joan', serif;
+    font-size: 1.5rem;
+
+    .author {
+        font-size: 1.125rem;
+    }
+}
+
+.coplien {
+    grid-area: coplien;
+    font-family: 'Kdam Thmor Pro', sans-serif;
+    font-size: 2rem;
+    text-align: right;
+
+    .author {
+        font-size: 1.5rem;
+    }
+}
+
+.atwood {
+    grid-area: atwood;
+    font-family: 'League Gothic', sans-serif;
+    font-size: 1.5rem;
+
+    .author {
+        font-size: 1.125rem;
+    }
+}
+
+.dijkstra {
+    grid-area: dijkstra;
+    font-family: 'Shadows Into Light', cursive;
+    font-size: 2rem;
+
+    .author {
+        font-size: 1.5rem;
+    }
+}
+
+.osborne {
+    grid-area: osborne;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.75rem;
+
+    .author {
+        font-size: 1.3125rem;
+    }
+}
+
+.gates {
+    grid-area: gates;
+    font-family: 'Roboto Slab', serif;
+    font-size: 2rem;
+    text-align: right;
+
+    .author {
+        font-size: 1.5rem;
+    }
+}
+
+/* Check for tablet and mobile layouts */
+@media (max-width: 800px) {
+    body {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "header header"
+            "adams sewell"
+            "coplien coplien"
+            "atwood dijkstra"
+            "osborne gates";
+    }
+
+    .coplien {
+        text-align: left;
+    }
+
+    .gates {
+        text-align: left;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "adams"
+            "sewell"
+            "coplien"
+            "atwood"
+            "dijkstra"
+            "osborne"
+            "gates";
+    }
+}
