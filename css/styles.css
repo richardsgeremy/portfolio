@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
+
 /* GLOBAL STYLING */
 body {
     margin: 0;
@@ -21,7 +22,8 @@ body {
     grid-area: header;
     background-color: #1e1e1e;
     border-bottom: 2px solid #2d2d2d;
-    padding: 24px;
+    padding: 24px 48px;
+    font-family: Consolas, monospace;
 
     display: grid;
     grid-template-areas: "name nav";
@@ -31,7 +33,7 @@ body {
     & h1 {
         grid-area: name;
         margin: 0;
-        font-size: 1.5rem;
+        font-size: 1.6rem;
     }
 }
 
@@ -49,6 +51,7 @@ main {
     padding: 16px;
     text-align: center;
     color: #9ca3af;
+    font-family: Consolas, monospace;
 
     & p {
         margin: 0;
@@ -60,6 +63,7 @@ main {
     grid-area: nav;
     display: flex;
     column-gap: 24px;
+    font-size: 1.1rem;
 
     & a {
         color: #e5e7eb;
@@ -67,11 +71,11 @@ main {
     }
 
     & a:hover {
-        color: #60a5fa;
+        color: #42d977;
     }
 
     & .g-current {
-        color: #60a5fa;
+        color: #42d977;
         font-weight: bold;
     }
 }
@@ -79,7 +83,7 @@ main {
 .g-card {
     background-color: #1e1e1e;
     border: 2px solid #2d2d2d;
-    border-radius: 8px;
+    /* border-radius: 8px; */
     padding: 24px;
     color: #e5e7eb;
     text-decoration: none;
@@ -89,7 +93,7 @@ main {
     }
     
     & h3 {
-        color: #60a5fa;
+        color: #42d977;
         margin-top: 0;
     }
 
@@ -99,24 +103,35 @@ main {
 }
 
 a {
-    color: #60a5fa;
+    color: #42d977;
 
     &:hover {
         text-decoration: underline;
     }
 }
 
+h2 i {
+    color: #42d977;
+    margin-right: 8px;
+}
+
+
 /* HOME PAGE STYLING */
 #p-home #s-intro {
     padding-top: 0;
     padding-bottom: 32px;
     border-bottom: 2px solid #2d2d2d;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    column-gap: 32px;
+    align-items: center;
 
     & .welcome {
-        color: #60a5fa;
+        color: #42d977;
         text-transform: uppercase;
         letter-spacing: 2px;
         font-weight: bold;
+        /* font-family: Consolas, monospace; */
     }
 
     & h2 {
@@ -128,6 +143,15 @@ a {
         color: #9ca3af;
         font-size: 1.2rem;
         font-weight: normal;
+    }
+
+    & .ascii-art {
+        color: #42d977;
+        font-family: Consolas, monospace;
+        font-size: 1.2rem;
+        margin: 0;
+        justify-self: center;
+        /* font-weight: bold; */
     }
 }
 
@@ -158,10 +182,15 @@ a {
     }
 
     & .g-card:hover {
-        border-color: #60a5fa;
+        border-color: #42d977;
         background-color: #262626;
     }
+
+    & i {
+        margin-right: 8px;
+    }
 }
+
 
 /* RESUME PAGE STYLING */
 #p-resume main {
@@ -247,6 +276,40 @@ a {
     }
 }
 
+
+/* OTHER SAMPLES PAGE STYLING */
+#p-game-design #s-projects {
+    display: grid;
+    grid-template-areas:
+        "dragonmage slugterra"
+        "dragonmage assassins";
+    grid-template-columns: 2fr 3fr;
+    gap: 24px;
+
+    & #s-dragonmage {
+        grid-area: dragonmage;
+    }
+
+    & #s-slugterra {
+        grid-area: slugterra;
+    }
+
+    & #s-assassins {
+        grid-area: assassins;
+    }
+
+    & img {
+        width: 100%;
+        padding-bottom: 16px;
+    }
+}
+
+#p-game-design #s-intro {
+    border-bottom: 2px solid #2d2d2d;
+    margin-bottom: 24px;
+}
+
+
 /* RESPONSIVE STYLING */
 @media (max-width: 700px) {
     .g-header {
@@ -256,6 +319,7 @@ a {
         grid-template-columns: 1fr;
         row-gap: 16px;
         text-align: center;
+        padding: 24px;
     }
 
     .g-nav {
@@ -274,6 +338,14 @@ a {
         row-gap: 16px;
     }
 
+    #p-home #s-intro {
+        grid-template-columns: 1fr;
+
+        & .ascii-art {
+            display: none;
+        }
+    }
+
     #p-resume main {
         grid-template-areas:
             "intro"
@@ -283,5 +355,19 @@ a {
             "education";
         grid-template-columns: 1fr;
         grid-template-rows: auto;
+    }
+
+    #p-game-design #s-projects {
+        grid-template-areas:
+            "dragonmage"
+            "slugterra" 
+            "assassins";
+        grid-template-columns: 1fr;
+
+        & #s-dragonmage img {
+            max-width: 320px;
+            display: block;
+            margin: 0 auto;
+        }
     }
 }
