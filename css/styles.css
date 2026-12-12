@@ -8,8 +8,8 @@ html {
 
 body {
     margin: 0;
-    background-color: #121212;
-    color: #e5e7eb;
+    background-color: #0a0a0a;
+    color: #d1d5db;
     font-family: "Inter", sans-serif;
     min-height: 100vh;
 
@@ -22,10 +22,18 @@ body {
     grid-template-columns: 1fr;
 }
 
+h1, h2 {
+    color: #f3f4f6;
+}
+
+p {
+    line-height: 1.5;
+}
+
 .g-header {
     grid-area: header;
-    background-color: #1e1e1e;
-    border-bottom: 2px solid #2d2d2d;
+    background-color: #161c19;
+    border-bottom: 2px solid #303d35;
     padding: 24px 48px;
     font-family: Consolas, monospace;
 
@@ -50,8 +58,8 @@ main {
 
 .g-footer {
     grid-area: footer;
-    background-color: #1e1e1e;
-    border-top: 2px solid #2d2d2d;
+    background-color: #161c19;
+    border-top: 2px solid #303d35;
     padding: 16px;
     text-align: center;
     color: #9ca3af;
@@ -79,20 +87,21 @@ main {
     }
 
     & a:hover {
-        color: #42d977;
+        color: #4ade80;
     }
 
     & .g-current {
-        color: #42d977;
+        color: #4ade80;
         font-weight: bold;
     }
 }
 
 .g-card {
-    background-color: #1e1e1e;
-    border: 2px solid #2d2d2d;
+    background-color: #141414;
+    border: 2px solid #303030;
+    border-top: 3px solid #4ade80;
     padding: 24px;
-    color: #e5e7eb;
+    color: #d1d5db;
     text-decoration: none;
 
     & h2 {
@@ -100,7 +109,7 @@ main {
     }
     
     & h3 {
-        color: #42d977;
+        color: #4ade80;
         margin-top: 0;
     }
 
@@ -110,7 +119,7 @@ main {
 }
 
 a {
-    color: #42d977;
+    color: #4ade80;
 
     &:hover {
         text-decoration: underline;
@@ -118,7 +127,7 @@ a {
 }
 
 h2 i {
-    color: #42d977;
+    color: #4ade80;
     margin-right: 8px;
 }
 
@@ -129,12 +138,14 @@ h2 i {
     list-style: none;
     padding: 0;
     margin: 16px 0;
+    font-family: Consolas, monospace;
 
     & li {
-        background-color: #292929;
-        border: 1px solid #414141;
+        background-color: #202020;
+        border: 1px solid #353535;
         padding: 4px 10px;
         font-size: 0.85rem;
+        color: #d1d5db;
     }
 }
 
@@ -143,14 +154,14 @@ h2 i {
 #p-home #s-intro {
     padding-top: 0;
     padding-bottom: 32px;
-    border-bottom: 2px solid #2d2d2d;
+    border-bottom: 2px solid #303d35;
     display: grid;
     grid-template-columns: 3fr 1fr;
     column-gap: 32px;
     align-items: center;
 
     & .welcome {
-        color: #42d977;
+        color: #4ade80;
         text-transform: uppercase;
         letter-spacing: 2px;
         font-weight: bold;
@@ -169,7 +180,7 @@ h2 i {
     }
 
     & .ascii-art {
-        color: #42d977;
+        color: #4ade80;
         font-family: Consolas, monospace;
         font-size: 1.2rem;
         margin: 0;
@@ -181,7 +192,7 @@ h2 i {
 #p-home #s-about {
     padding-top: 32px;
     padding-bottom: 32px;
-    border-bottom: 2px solid #2d2d2d;
+    border-bottom: 2px solid #303d35;
 
     & h2 {
         font-size: 1.8rem;
@@ -205,8 +216,8 @@ h2 i {
     }
 
     & .g-card:hover {
-        border-color: #42d977;
-        background-color: #262626;
+        border-color: #4ade80;
+        background-color: #202923;
     }
 
     & i {
@@ -232,7 +243,7 @@ h2 i {
 
 #p-resume #s-intro {
     grid-area: intro;
-    border-bottom: 2px solid #2d2d2d;
+    border-bottom: 2px solid #303d35;
 }
 
 #p-resume #s-contact {
@@ -274,7 +285,7 @@ h2 i {
     align-self: stretch;
 
     & article {
-        border-top: 2px solid #2d2d2d;
+        border-top: 2px solid #303d35;
         padding-top: 24px;
         padding-bottom: 24px;
     }
@@ -346,14 +357,14 @@ h2 i {
 }
 
 #p-game-design #s-intro {
-    border-bottom: 2px solid #2d2d2d;
+    border-bottom: 2px solid #303d35;
     margin-bottom: 24px;
 }
 
 
 /* IT & WEB PROJECTS PAGE STYLING */
 #p-web-apps #s-intro {
-    border-bottom: 2px solid #2d2d2d;
+    border-bottom: 2px solid #303d35;
     margin-bottom: 24px;
 }
 
