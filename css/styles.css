@@ -116,10 +116,16 @@ main {
     & p {
         margin-bottom: 0;
     }
+
+    & a {
+        margin-top: auto;
+        font-family: Consolas, monospace;
+    }
 }
 
 a {
     color: #4ade80;
+    text-decoration: none;
 
     &:hover {
         text-decoration: underline;
@@ -341,10 +347,6 @@ h2 i {
         display: flex;
         flex-direction: column;
 
-        & a {
-            margin-top: auto;
-        }
-
         & h3 {
             margin-bottom: 4px;
         }
@@ -389,10 +391,6 @@ h2 i {
 
         & p {
             margin-top: 8px;
-        }
-
-        & a {
-            margin-top: auto;
         }
     }
 }
@@ -452,18 +450,18 @@ h2 i {
     }
 
     #p-game-design #s-projects {
-        grid-template-areas:
-            "dragonmage"
-            "slugterra" 
-            "assassins";
-        grid-template-columns: 1fr;
+    grid-template-areas:
+        "dragonmage"
+        "slugterra"
+        "assassins";
+    grid-template-columns: 1fr;
 
-        & #s-dragonmage img {
-            max-width: 320px;
-            display: block;
-            margin: 0 auto;
-        }
+    & #s-dragonmage img {
+        max-width: 250px;
+        display: block;
+        margin: 0 auto;
     }
+}
 
     #p-web-apps #s-projects {
         grid-template-columns: 1fr;
